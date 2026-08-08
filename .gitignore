@@ -1,0 +1,27 @@
+# Build & IDE outputs
+bin/
+obj/
+dist/
+.angular/
+node_modules/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Angular cache
+.cache/
+
+# Environment files
+.env
+.env.*

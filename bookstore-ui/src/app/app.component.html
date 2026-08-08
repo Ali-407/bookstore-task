@@ -1,0 +1,38 @@
+<!-- Bootstrap 5 Header Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" routerLink="/books">
+      📚 Bookstore App
+    </a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/books" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+            Books List
+          </a>
+        </li>
+        <li class="nav-item">
+          <!-- <a class="nav-link" routerLink="/books/add" routerLinkActive="active">
+            Add Book
+          </a> -->
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Page Router Container -->
+<main class="py-4 bg-light min-vh-100">
+  <router-outlet></router-outlet>
+</main>
